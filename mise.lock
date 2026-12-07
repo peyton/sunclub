@@ -164,7 +164,7 @@ version = "3.10.2"
 backend = "npm:prettier"
 
 [[tools."npm:wrangler"]]
-version = "4.170.0"
+version = "4.171.0"
 backend = "npm:wrangler"
 
 [[tools.pkl]]
