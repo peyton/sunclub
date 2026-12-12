@@ -7,7 +7,7 @@ just = "1.59.0"
 tuist = { version = "4.219.0", os = ["macos"] }
 hk = "2.16.0"
 actionlint = "1.7.12"
-python = "3.15.0"
+python = "3.15.3"
 uv = "0.13.13"
 node = "26.15.0"
 "npm:prettier" = "3.10.2"
