@@ -458,20 +458,20 @@ url = "https://github.com/realm/SwiftLint/releases/download/0.65.1/portable_swif
 url_api = "https://api.github.com/repos/realm/SwiftLint/releases/assets/524187565"
 
 [[tools.tuist]]
-version = "4.219.0"
+version = "4.220.0"
 backend = "aqua:tuist/tuist"
 
 [tools.tuist."platforms.macos-arm64"]
-checksum = "sha256:03f5e69390ebb81443da3ef05237c259a0bdca1585b3a9294937bd82adae0d7e"
+checksum = "sha256:3a045932a93aaf4e328e0bc0a5f6a3b475d76bb5736f8e7f86a5983bef83bfa0"
 checksum_source = "mise-versions"
-url = "https://github.com/tuist/tuist/releases/download/4.219.0/tuist.zip"
-url_api = "https://api.github.com/repos/tuist/tuist/releases/assets/844230986"
+url = "https://github.com/tuist/tuist/releases/download/4.220.0/tuist.zip"
+url_api = "https://api.github.com/repos/tuist/tuist/releases/assets/878217292"
 
 [tools.tuist."platforms.macos-x64"]
-checksum = "sha256:03f5e69390ebb81443da3ef05237c259a0bdca1585b3a9294937bd82adae0d7e"
+checksum = "sha256:3a045932a93aaf4e328e0bc0a5f6a3b475d76bb5736f8e7f86a5983bef83bfa0"
 checksum_source = "mise-versions"
-url = "https://github.com/tuist/tuist/releases/download/4.219.0/tuist.zip"
-url_api = "https://api.github.com/repos/tuist/tuist/releases/assets/844230986"
+url = "https://github.com/tuist/tuist/releases/download/4.220.0/tuist.zip"
+url_api = "https://api.github.com/repos/tuist/tuist/releases/assets/878217292"
 
 [[tools.uv]]
 version = "0.13.15"
